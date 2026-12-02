@@ -11,6 +11,8 @@ from src.constants import (
     OP_SGN,
     OP_STORE_MEM,
     REG_COUNT,
+    SGN_NEG,
+    SGN_POS,
 )
 from src.decode import decode_at
 
@@ -37,7 +39,7 @@ def _execute_code(memory, regs, limit):
 
 
 def _execute(instr, regs, memory):
-    """Выполняет одну команду. sgn появится на этапе 4."""
+    """Выполняет одну команду УВМ."""
     opcode = instr["a"]
     if opcode == OP_LOAD_CONST:
         _load_const(regs, instr["b"], instr["c"])
@@ -49,7 +51,8 @@ def _execute(instr, regs, memory):
         _store_mem(regs, memory, instr["b"], instr["c"])
         return
     if opcode == OP_SGN:
-        _fail("команда sgn ещё не реализована")
+        _sgn(regs, memory, instr["b"], instr["c"])
+        return
     _fail(f"неизвестная команда: {opcode}")
 
 
@@ -66,6 +69,20 @@ def _load_mem(regs, memory, addr, reg):
 def _store_mem(regs, memory, src, addr_reg):
     """Пишет регистр в память по адресу из другого регистра."""
     memory[regs[addr_reg]] = regs[src]
+
+
+def _sgn(regs, memory, addr, reg):
+    """Пишет знак регистра в память по адресу."""
+    memory[addr] = _sign(regs[reg])
+
+
+def _sign(value):
+    """Возвращает −1, 0 или 1."""
+    if value > EMPTY_COUNT:
+        return SGN_POS
+    if value < EMPTY_COUNT:
+        return SGN_NEG
+    return EMPTY_COUNT
 
 
 def _to_signed(value):
