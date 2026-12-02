@@ -1,0 +1,227 @@
+[
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 600
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 601
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 602
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 603
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 604
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 605
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 606
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 607
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_const",
+    "b": 2,
+    "c": 608
+  },
+  {
+    "op": "load_const",
+    "b": 1,
+    "c": 0
+  },
+  {
+    "op": "store_mem",
+    "b": 1,
+    "c": 2
+  },
+  {
+    "op": "load_mem",
+    "b": 600,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 600,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 601,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 601,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 602,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 602,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 603,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 603,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 604,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 604,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 605,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 605,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 606,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 606,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 607,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 607,
+    "c": 1
+  },
+  {
+    "op": "load_mem",
+    "b": 608,
+    "c": 1
+  },
+  {
+    "op": "sgn",
+    "b": 608,
+    "c": 1
+  }
+]
