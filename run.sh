@@ -3,15 +3,10 @@ set -e
 cd "$(dirname "$0")"
 export PYTHONPATH="."
 
-echo "=== Ошибка: нет --source ==="
-set +e
-python3 -m src.main --output output/program.bin
-set -e
-
-echo "=== Этап 1: поля A, B, C ==="
+echo "=== Этап 2: байты спецификации ==="
 python3 -m src.main \
   --source fixtures/spec_cases.json \
-  --output output/program.bin \
+  --output output/spec.bin \
   --test-mode
 
 echo "=== Юнит-тесты ==="
